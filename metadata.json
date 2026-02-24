@@ -1,0 +1,5 @@
+{
+  "name": "每日工作日志",
+  "description": "一个简单的应用程序，用于跟踪每日工作进度并规划第二天的工作。",
+  "requestFramePermissions": []
+}
